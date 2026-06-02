@@ -1,0 +1,9 @@
+name,age,gender,blood_group,phone,email,city,latitude,longitude,last_donation_date,availability_status,previous_donations
+Aarav Sharma,29,male,O-,+91 9876501001,aarav@example.com,New Delhi,28.6139,77.2090,2025-12-10,true,4
+Meera Iyer,34,female,A+,+91 9876501002,meera@example.com,New Delhi,28.5355,77.3910,2025-11-22,true,3
+Kabir Singh,42,male,B+,+91 9876501003,kabir@example.com,Gurugram,28.4595,77.0266,2025-10-01,true,5
+Ananya Das,25,female,AB-,+91 9876501004,ananya@example.com,Noida,28.5355,77.3910,2026-05-20,true,1
+Rohan Gupta,37,male,O+,+91 9876501005,rohan@example.com,Faridabad,28.4089,77.3178,2025-09-15,false,6
+Sara Khan,31,female,A-,+91 9876501006,sara@example.com,New Delhi,28.7041,77.1025,2025-08-11,true,2
+Vikram Rao,48,male,B-,+91 9876501007,vikram@example.com,Noida,28.5672,77.3260,2025-12-19,true,7
+Diya Patel,22,female,AB+,+91 9876501008,diya@example.com,Gurugram,28.4817,77.0930,,true,0
